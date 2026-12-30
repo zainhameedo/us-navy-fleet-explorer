@@ -1,6 +1,6 @@
 {
   "event": "Cuba strike",
-  "checked": "2026-12-29T18:30-05:00",
+  "checked": "2026-12-29T20:46-05:00",
   "roles": {
     "f35a": "Carried out the strike",
     "kc135": "Supported the strike",
@@ -14,6 +14,13 @@
     "venom": "Seen aboard Woody, not reported in the strike"
   },
   "entries": [
+    {
+      "at": "2026-12-29T16:30-05:00",
+      "when": "Dec 29, afternoon ET",
+      "assets": ["f35a"],
+      "text": "Satellite images from Vantor and Planet Labs showed several buildings at the Havana shipyard damaged or destroyed by the F-35A strike. The War Zone said the damage was limited to specific buildings and fit the Small Diameter Bombs the jets dropped. The images do not show what was inside.",
+      "sources": [["The War Zone", "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"], ["Business Insider via Yahoo", "https://www.yahoo.com/news/us/articles/satellite-images-show-damage-cuba-005158767.html"]]
+    },
     {
       "at": "2026-12-28T10:00-05:00",
       "when": "Dec 28, morning ET",
